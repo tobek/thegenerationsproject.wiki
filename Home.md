@@ -108,9 +108,9 @@ First, create a dump by logging in to production and using `mysqldump`:
     ssh ubuntu@52.5.137.30 -i ~/.ssh/tgp-ubuntu-1.pem
     mysqldump -u root -p tgp > tgp-dump.sql
 
-Then log out.
+(root credentials for MySQL on that machine can be found in `/var/www/thegenerationsproject.info/.env`)
 
-From your local machine, you can grab that file using `scp` for instance:
+Next, log out, and from your local machine, you can grab the database dump using `scp` for instance:
 
     scp -i ~/.ssh/tgp-ubuntu-1.pem ubuntu@52.5.137.30:tgp-dump.sql tgp-dump.sql
 
