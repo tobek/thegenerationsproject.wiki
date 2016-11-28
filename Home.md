@@ -1,3 +1,16 @@
+* [Codebase Overview](#codebase-overview)
+* [Initialization](#initialization)
+    * [Summary](#summary)
+    * [Setting up local Nginx/PHP-FPM server](#setting-up-local-nginxphp-fpm-server)
+    * [Set up local MySQL database](##set-up-local-mysql-database)
+    * [Set up .env config](#set-up-env-config)
+    * [Install PHP dependencies (like WordPress) with Composer](#install-php-dependencies-like-wordpress-with-composer)
+    * [Install frontend dependencies](#install-frontend-dependencies)
+    * [Run a local development server](#run-a-local-development-server)
+* [Maintenance](#maintenance)
+    * [Installing/updating plugins](#installingupdating-plugins)
+* [Deployment](#deployment)
+
 # Codebase overview
 
 See [Roots Bedrock](https://roots.io/bedrock/) docs for details about the overall stack and architecture.
