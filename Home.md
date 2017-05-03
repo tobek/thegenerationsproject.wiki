@@ -6,6 +6,7 @@
     * [Set up .env config](#set-up-env-config)
     * [Install PHP dependencies (like WordPress) with Composer](#install-php-dependencies-like-wordpress-with-composer)
     * [Install frontend dependencies](#install-frontend-dependencies)
+    * [Copying images from production server](#copying-images-from-production-server)
     * [Run a local development server](#run-a-local-development-server)
 * [Maintenance](#maintenance)
     * [Installing/updating plugins](#installingupdating-plugins)
@@ -134,7 +135,17 @@ There is one plugin that required extensive modification to one file, so (this i
 
     cp tgp-theme/templates/gss_html-override.php web/app/plugins/gallery-slideshow/gss_html.php
 
-You should now be able to visit a working local copy of the site, although JS and CSS will be broken.
+You should now be able to visit a working local copy of the site, although JS and CSS will be broken, and images will be missing.
+
+### Copying images from production server
+
+We can use `scp` again to get media uploads that are referenced by the DB dump we got.
+
+From the root directory of the repo (not `tgp-theme/`) run:
+
+    scp -r -i ~/.ssh/tgp-ubuntu-1.pem ubuntu@52.5.137.30:/var/www/thegenerationsproject.info/web/app/uploads/* web/app/uploads/
+
+It could take 5-10 minutes.
 
 ### Install frontend dependencies
 
